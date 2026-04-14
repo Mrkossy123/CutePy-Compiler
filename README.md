@@ -1,6 +1,3 @@
-# CutePy-Compiler
-Compiler for the CutePy language in Python, including lexical analysis, parsing, intermediate code generation, symbol table construction, and final assembly code generation
-
 # CutePy Compiler
 
 Compiler for the CutePy language, implemented in Python.
@@ -23,17 +20,18 @@ Compiler for the CutePy language, implemented in Python.
 5. Παραγωγή τελικού κώδικα
 
 ## Αρχεία Repository
-- `cutePy_Compilers_project.py` — κύρια υλοποίηση του compiler
+- `cutePy_compilers_project.py` — κύρια υλοποίηση του compiler
+- `fibonacci.cpy` — παράδειγμα αρχείου εισόδου
+- `count_digits.cpy` — παράδειγμα αρχείου εισόδου
 - `Report_compilers.pdf` — αναφορά εργασίας
-- `*.cpy` — αρχεία εισόδου της γλώσσας CutePy, εφόσον περιλαμβάνονται
 
 ## Απαιτήσεις
 - Python 3
 - Ένα αρχείο εισόδου με κατάληξη `.cpy`
 
 ## Εκτέλεση
-Το πρόγραμμα εκτελείται από το terminal / command prompt και δέχεται ως όρισμα ένα αρχείο CutePy (`.cpy`).
+Το πρόγραμμα εκτελείται από terminal / command prompt και δέχεται ως όρισμα ένα αρχείο CutePy (`.cpy`).
 
 ### Βασική μορφή εκτέλεσης
 ```bash
-python cutePy_Compilers_project.py program.cpy
+python cutePy_compilers_project.py program.cpy
